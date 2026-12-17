@@ -13,7 +13,7 @@
         <maven.compiler.source>25</maven.compiler.source>
         <maven.compiler.target>25</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <javalin.version>7.2.4</javalin.version>
+        <javalin.version>7.3.0</javalin.version>
         <project.version>${revision}</project.version>
     </properties>
 
@@ -213,7 +213,7 @@
         <dependency>
             <groupId>org.postgresql</groupId>
             <artifactId>postgresql</artifactId>
-            <version>42.7.14</version>
+            <version>42.7.15</version>
         </dependency>
         <dependency>
             <groupId>com.auth0</groupId>
